@@ -8,3 +8,7 @@ nbactions.xml
 nb-configuration.xml
 nbproject/
 *.class
+out/
+*.iml
+.DS_Store
+local.properties
